@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+torchaudio
+tqdm
+transformers
+datasets
+evaluate
+imbalanced-learn
+huggingface_hub
